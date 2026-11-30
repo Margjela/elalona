@@ -1,3 +1,160 @@
 *{
     box-sizing: border-box;
+    margin:0;
+    padding: 0;
+    font-family: "Poppins",sans-serif;
+}
+
+body{
+    width: 100%;
+    background-color:#015958;
+    overflow-x: hidden;
+
+}
+
+header{
+    background-color: #023535;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+    min-height: 90px;
+    flex-wrap: wrap;
+}
+li,a,button {
+    font-weight: 500;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+
+}
+.logo{
+    cursor: pointer;
+    width: auto;
+    max-height: 70px;
+}
+.nav-links {
+    list-style: none;
+}
+.nav-links li {
+    display: inline-block;
+    padding: 0 20px;
+}
+.nav-links li a {
+    transition: color 0.3s ease;
+}
+.nav-links a:hover {
+    color:#008f8c;
+
+}
+
+.nav-butonat{
+    display: flex;
+    gap: 10px;
+}
+.nav-butonat button{
+    padding:9px 25px;
+    background-color: #015958;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.nav-butonat button:hover{
+    background-color: #008f8c;
+    color: #ffffff;
+
+}
+.home{
+    background-image: url(logoEventopia.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: calc(100vh-90px);
+    display:flex;
+    align-items: center;
+    padding: 50px 10%;
+}
+.action2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 550px;
+}
+.contenti-home h3{
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #dde4ff;
+}
+.contenti-home h1{
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    color: #ffffff;
+}
+.contenti-home p{
+    font-size: 16px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color:#dde4ff;
+}
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.searchbox {
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0 12px;
+    background: #008f8c;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: width 0.4s ease;
+    overflow: hidden;
+}
+.searchbox:hover,
+.searchbox.active{
+    width: 300px;
+    justify-content: space-between;
+}
+.searchbox input{
+    color: white;
+    width: 0;
+    outline: none;
+    border: none;
+    background: transparent;
+    font-size: 15px;
+    transition:width 0.4s ease;
+}
+
+.searchbox:hover input,
+.searchbox.active input {
+    width: 85%;
+}
+.searchbox input::placeholder{
+    color: #e0e0e0;
+}
+.searchbox a.fas{
+    color: #023535;
+    font-size: 18px;
+}
+.view-more-btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    color: white;
+    background-color: #008f8c;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.view-more-btn:hover{
+    background-color: #023535;
+    transform: scale(1.03);
 }
