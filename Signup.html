@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Eventify</title>
+    
+</head>
+<body>
+
+<div class="container">
+
+    <div class="welcome">
+        <h1>EVENTIFY</h1>
+        <div class="icon"></div>
+        <h2>Join Our Community!</h2>
+        <p>Create your account and explore amazing events around you.</p>
+        <a href="Signin.html" class="outline-btn">Sign In</a>
+    </div>
+
+    <div class="form-container">
+
+        <form id="registerForm">
+            <h2>Create Account</h2>
+            <p class="description">Register to get started</p>
+
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" id="fullName"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-box">
+                <label>Username</label>
+                <input type="text" id="username"
+                       placeholder="Choose a username" required>
+            </div>
+
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" id="registerEmail"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Gender</label>
+                <select id="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Password</label>
+                <div class="password-box">
+                    <input type="password" id="registerPassword"
+                           placeholder="Create password"
+                           minlength="6" required>
+                    <button type="button"
+                            onclick="togglePassword('registerPassword', this)">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <label>Confirm Password</label>
+                <div class="password-box">
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm password" required>
+                    <button type="button"
+                            onclick="togglePassword('confirmPassword', this)">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+            <div class="interests">
+                <label>Favorite Events:</label>
+
+                <div class="choices">
+                    <label><input type="radio" name="interest"
+                                  value="Music" required> Music</label>
+                    <label><input type="radio" name="interest"
+                                  value="Sports"> Sports</label>
+                    <label><input type="radio" name="interest"
+                                  value="Art"> Art</label>
+                </div>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I accept Terms & Conditions</label>
+            </div>
+
+            <button type="submit" class="main-btn">Register</button>
+
+            <p class="bottom-text">
+                Already have an account?
+                <a href="Signin.html">Login</a>
+            </p>
+        </form>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
