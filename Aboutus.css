@@ -59,12 +59,6 @@ li,a,button {
 }
 
 
-
-
-
-
-
-
 body {
     background: #f9f9f9;
     color: #333;
@@ -208,7 +202,7 @@ body {
 }
 
 .card-wrapper {
-    align-items: center;
+    
     max-width: 90%;
     margin: 0 auto;
     padding: 50px;

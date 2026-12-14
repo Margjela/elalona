@@ -226,64 +226,9 @@ border-top: 5px solid #0f766e;
     margin-top: auto;
     width: fit-content;
 }
-/*
-footer,
-.footer {
-text-align: center;
-padding: 20px;
-margin-top: 36px;
-background-color: #064e4a;
-color: #ffffff;
-}
 
-/* er-container{
-    max-width: 1100px;
-    margin: 0 auto 16px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    text-align: left;
-}
 
-.footer-title {
-    margin: 0 0 8px;
-    font-size: 16px;
-    color: #99f6e4;
 
-}
-.footer-links {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.footer-links a {
-    color: #ffffff;
-    text-decoration: none;
-}
-.footer-links a:hover{
-    color: #99f6e4;
-}
-
-.social-links  {
-    display: flex;
-    gap: 12px;
-}
-
-.social-icon {
-    color: #ffffff;
-    text-decoration: none;
-}
-.social-icon:hover {
-    color: #5eead4;
-}
-
-.footer-bottom {
-    border-top:1px solid rgba(255, 255, 255, 0.2);
-    padding-top: 12px;
-    font-size: 13px;
-}
-*/
 footer {
     text-align: center;
     padding: 20px;
