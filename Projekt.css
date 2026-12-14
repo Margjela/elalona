@@ -183,19 +183,111 @@ li,a,button {
     transform: scale(1.03);
 }
 
+.what-we-offer {
+    background: url('../Images/Backgroundi-i-dyte-.png') ;
+    background-size: 100% ;
+    border-radius: 10px;
+    padding-top: 50px 20px;
+    background-repeat: no-repeat;
+    min-height: auto; 
+  
+}
+
+.titulli {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-family: "Poppins", sans-serif;
+    color:#023535;
+}
+
+.katroret {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;  
+    gap: 20px;
+}
+
+.katrori {
+    flex: 1;   
+    min-width: 280px;  
+    max-width: 350px;  
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: #008F8C;
+    text-align: center;
+    margin-top: 100px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.katrori:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+}
+.katrori h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #023535;
+  
+}
+.katrori p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+
+.parasliderit {
+    background-color: #023535; 
+    color: #fff; 
+    padding: 40px 10%; 
+    border-radius: 10px; 
+    text-align: center; 
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1); 
+    margin-top: 50px; 
+}
+
+.titullisliderit {
+    font-size: 2.5rem; 
+    font-weight: 700; 
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif; 
+    color: #DDE4FF; 
+}
+
+.paragrafi {
+    font-size: 1.2rem; 
+    line-height: 1.6; 
+    font-family: "Poppins", sans-serif; 
+    color: #EDF0F1; 
+    max-width: 900px; 
+    margin: 0 auto; 
+}
+
+.parasliderit:hover {
+    background-color: #0A7075; 
+    transform: translateY(-5px); 
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15); 
+    transition: all 0.3s ease-in-out; 
+}
+
+
+
+
 
 
 
 .footer {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
     background-color: #023535;
-    color: #edf0f1;
     padding: 40px 10%;
-    text-align: center;
-    font-family: "Poppins", sans-serif;
-    box-shadow: 0px -5px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
 }
 
 .footer-container {
+    width: 100%;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
@@ -203,7 +295,13 @@ li,a,button {
 
 .footer-section {
     flex: 1;
-    margin: 20px;
+    min-width: 200px;
+}
+
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
 }
 
 .footer-title {
@@ -263,3 +361,6 @@ li,a,button {
 .footer-bottom p {
     margin: 0;
 }
+
+
+
