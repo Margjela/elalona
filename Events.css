@@ -20,7 +20,7 @@ header{
     align-items: center;
     padding: 10px 10%;
     min-height: 90px;
-    flex-wrap: wrap;
+    flex-wrap: wrap; 
 }
 li,a,button {
     font-weight: 500;
@@ -113,12 +113,7 @@ border-top: 5px solid #0f766e;
     text-decoration: none;
     width: fit-content;
 }
-.card .butoni button,
-.card .butoni a,
-.card a.butoni {
-    font-weight: 600;
-    color: #ffffff;
-}
+
 
 .form {
     display: flex;
